@@ -1,0 +1,1 @@
+"""Worker bot implementation for the Telegram bot manager."""
